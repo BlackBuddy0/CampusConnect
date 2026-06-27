@@ -1,0 +1,26 @@
+.sidebar-option-container {
+  width: 100%;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  background-color: transparent;
+  border: none;
+  text-align: left;
+}
+
+.sidebar-option-container:hover {
+  background-color: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.sidebar-option-container.active {
+  background-color: #eff6ff;
+  color: var(--accent-color);
+  font-weight: 600;
+}

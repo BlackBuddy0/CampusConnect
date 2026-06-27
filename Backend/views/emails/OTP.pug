@@ -1,0 +1,15 @@
+extends base
+
+block content
+  p
+    | Use the OTP below to complete #{purpose} verification.
+
+  .center
+    h1(style="letter-spacing:8px;color:#2563eb")
+      = otp
+
+  p
+    | This OTP is valid for 10 minutes.
+
+  p
+    | Do not share it with anyone.
