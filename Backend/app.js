@@ -4,7 +4,6 @@ const studentRouter = require('./Routes/studentRouter');
 const facultyRouter = require('./Routes/facultyRouter');
 const clubRouter = require('./Routes/clubRouter');
 const authRouter = require('./Routes/authRouter');
-const bookingRouter = require('./Routes/bookingRouter');
 const globalErrorHandler = require('./Utils/globalErrorHandler');
 const AppError = require('./Utils/appError');
 
@@ -26,7 +25,6 @@ app.use('/campusconnect/v1/auth', authRouter)
 app.use('/campusconnect/v1/students', studentRouter);
 app.use('/campusconnect/v1/faculty', facultyRouter);
 app.use('/campusconnect/v1/clubs', clubRouter);
-app.use('/campusconnect/v1/booking', bookingRouter);
 
 // Handle undefined routes
 // app.all('*', (req, res, next) => {
